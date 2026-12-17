@@ -1,0 +1,5 @@
+{
+ "name":"弦动练习","appid":"__UNI__CD6A981","versionName":"1.2.1","versionCode":"121","vueVersion":"3","uniStatistics":{"enable":false},
+ "app-plus":{"usingComponents":true,"compilerVersion":3,"nvueCompiler":"uni-app","screenOrientation":["portrait-primary","landscape-primary","landscape-secondary"],"modules":{"Record":{}},"distribute":{"ios":{"privacyDescription":{"NSMicrophoneUsageDescription":"用于吉他调音、录音评分和本机回放。"}},"android":{"permissions":["<uses-permission android:name=\"android.permission.RECORD_AUDIO\"/>"]}}},
+ "h5":{"title":"成都 · 吉他跟弹","router":{"mode":"hash","base":"./"}}
+}

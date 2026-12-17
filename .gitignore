@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# HBuilderX 构建产物（体积大，可由源码重新构建）
+unpackage/
+
+# Xcode 本地用户状态（含本机用户名与本地绝对路径）
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# 依赖与日志
+node_modules/
+*.log
